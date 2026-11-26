@@ -1,0 +1,6 @@
+{"at":0,"kind":"policy","record":{"rev":1,"experiment":"fixed","flags":[{"name":"fast","variant":"on","rollout":100,"group":"header","prio":8},{"name":"rich","variant":"on","rollout":100,"group":"header","prio":3},{"name":"trace","variant":"on","rollout":100,"requires":[["rich","on"]]},{"name":"view","variant":"on","rollout":100},{"name":"left","variant":"on","rollout":100,"requires":[["right","on"]]},{"name":"right","variant":"on","rollout":100,"requires":[["left","on"]]}]}}
+{"at":1,"kind":"pick","record":{"session":"s","subject":"rig","attrs":{},"names":["fast","rich","trace","view","left"]}}
+{"at":2,"kind":"used","record":{"session":"s","name":"fast","variant":"on","occurred":2}}
+{"at":3,"kind":"used","record":{"session":"s","name":"rich","variant":"on","occurred":2}}
+{"at":4,"kind":"used","record":{"session":"s","name":"fast","variant":"on","occurred":2}}
+{"at":5,"kind":"inspect","record":{"session":"s"}}

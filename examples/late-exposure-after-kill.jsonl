@@ -1,0 +1,12 @@
+{"at":0,"kind":"policy","record":{"rev":1,"experiment":"fixed","flags":[{"name":"parser","variant":"new","rollout":100},{"name":"head","variant":"p2","rollout":100,"requires":[["parser","new"]]}]}}
+{"at":1,"kind":"pick","record":{"session":"s","subject":"rig","attrs":{},"names":["parser","head"]}}
+{"at":2,"kind":"used","record":{"session":"s","name":"parser","variant":"new","occurred":2}}
+{"at":3,"kind":"policy","record":{"rev":2,"experiment":"fixed","flags":[{"name":"parser","variant":"new","rollout":0},{"name":"head","variant":"p2","rollout":100,"requires":[["parser","new"]]}]}}
+{"at":4,"kind":"resume","record":{"session":"s"}}
+{"at":5,"kind":"pick","record":{"session":"new","subject":"rig","attrs":{},"names":["parser","head"]}}
+{"at":6,"kind":"kill","record":{"name":"parser","variant":"new"}}
+{"at":7,"kind":"used","record":{"session":"s","name":"head","variant":"p2","occurred":4}}
+{"at":8,"kind":"restart","record":{}}
+{"at":9,"kind":"used","record":{"session":"s","name":"head","variant":"p2","occurred":8}}
+{"at":10,"kind":"resume","record":{"session":"s"}}
+{"at":11,"kind":"inspect","record":{"session":"s"}}
